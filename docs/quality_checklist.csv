@@ -1,0 +1,11 @@
+id;check_item;status;notes
+Q01;Воспроизведены и описаны дефекты B01-B04 из bug_cases.json;выполнено;Зафиксировано в README.md
+Q02;Обработка broken_items.json без падений (null/отсутствующий title);выполнено;Нормализация в normalizeItem()
+Q03;Убрана фильтрация из шаблонов в пользу computed;выполнено;visibleItems и filteredCount в useCatalogAudit
+Q04;Отсутствует мутация props в дочерних компонентах;выполнено;Изменения через defineEmits
+Q05;Устойчивый :key по id во всех v-for;выполнено;Не используется индекс массива
+Q06;Компоненты разделены по ответственности;выполнено;App, TaskForm, FilterPanel, ItemList, ItemCard
+Q07;Автоматизированные проверки (минимум 3 теста);выполнено;tests/catalogAudit.test.mjs (node --test)
+Q08;Замеры производительности по performance_cases.json;выполнено;filter_1000 и rapid_filter_switch описаны в README
+Q09;Production сборка npm run build без ошибок;выполнено;Папка dist собирается корректно
+Q10;История Git с веткой quality и минимум 5 коммитами;выполнено;См. инструкцию коммитов в README
